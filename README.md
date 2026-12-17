@@ -15,6 +15,8 @@ Programming for Problem Solving (PPS) lab programs, algorithms, and practice pro
 
 ⭐ Academic year: 2026 - 2027
 
+⭐ GitHub link:https://github.com/sayaliingale0912/Programming-for-problem-solving-
+
 📁 Repository Structure
 
 🎯- "assignment1_a.c" - Syntax error fix (missing ";" and "&")
